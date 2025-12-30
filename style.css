@@ -1,0 +1,207 @@
+body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .main1 {
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+            position: relative;
+        }
+
+        .sub11 {
+            width: 100vw;
+            height: 75vh;
+            background-color: blueviolet;
+            position: absolute;
+            top: 0vw;
+            left: 0vh;
+        }
+
+        .sub12 {
+            width: 100vw;
+            height: 35vh;
+            background-color: brown;
+            position: absolute;
+            top: 70vh;
+            overflow: hidden;
+            transition: all 4s ease-in-out;
+
+        }
+
+        .sub11 img {
+            width: 100vw;
+            height: 70vh;
+        }
+
+        .sub12 img {
+            width: 100vw;
+            height: 75vh;
+        }
+
+        .main1:hover .sub12 {
+            height: 75vh;
+            top: 25vh;
+
+        }
+
+        .sub13 {
+
+            position: absolute;
+            top: 3vw;
+
+            font-size: x-large;
+            color: aliceblue;
+            right: auto;
+            font-weight: bold;
+            background: linear-gradient(to right, red, yellow);
+            -webkit-background-clip: text;
+            color: transparent;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .sub13 td {
+            padding-left: 30px;
+        }
+
+        .sub14 {
+            width: 100vw;
+
+
+            position: absolute;
+            bottom: 45vh;
+            left: -10vw;
+            font-size: 200px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            font-weight: bold;
+            background: linear-gradient(to right, red, yellow);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .main1:hover .sub14 {
+            left: 0vw;
+            bottom: 15vh;
+            transition: all 3s ease-in-out;
+            z-index: 0;
+        }
+
+        .sub15 {
+            position: absolute;
+            top: 2vh;
+            right: 2vw;
+
+        }
+
+        .sub15 img {
+            width: 100px;
+            height: 100px;
+
+
+        }
+
+        .main2 {
+            width: 100vw;
+            height: 100vh;
+            background: black;
+
+
+        }
+
+        .main2 video {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+
+        }
+
+        .main3 {
+            width: 100vw;
+            height: 100vh;
+            background-color: blueviolet;
+            position: relative;
+        }
+
+        .box3 {
+            width: 50vw;
+            height: 50vh;
+        }
+
+        .sub31 {
+            background-color: rgb(255, 0, 0);
+            position: absolute;
+            left: 0vw;
+            top: 0vh;
+        }
+
+        .sub32 {
+            background-color: brown;
+            position: absolute;
+            top: 0vh;
+            right: 0vw;
+        }
+
+        .sub33 {
+            background-color: rgb(112, 215, 21);
+            position: absolute;
+            top: 50vh;
+            left: 0vw;
+
+        }
+
+        .sub34 {
+            background-color: rgb(72, 77, 207);
+            position: absolute;
+            top: 50vh;
+            right: 0vw;
+        }
+
+        .box3 img {
+            width: 50vw;
+            height: 50vh;
+            object-fit: cover;
+            transition: all 1s ease-in-out;
+
+        }
+
+        .box3 img:hover {
+            transform: scale3d(1.2, 1.2, 1.5);
+
+        }
+
+        .main4 {
+
+            width: 100vw;
+            background: linear-gradient(to right, red, yellow);
+            font-size: large;
+            color: black;
+            text-align: center;
+            margin: 0 auto;
+            /* CENTER */
+            padding: 20px;
+            border-radius: 10px;
+
+
+        }
+
+        .main4 button {
+            width: 15vw;
+            height: 50px;
+            background-color: red;
+            font-size: larger;
+            color: beige;
+            border: 3px solid silver;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .main4 button:hover {
+            background-color: goldenrod;
+        }
+
+        p {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: larger;
+        }
